@@ -299,7 +299,14 @@ if __name__ == "__main__":
     if mode == "login-start":
         asyncio.run(login_start())
     elif mode == "login-finish":
-        asyncio.run(login_finish(sys.argv[2] if len(sys.argv) > 2 else ""))
+        code = sys.argv[2] if len(sys.argv) > 2 else ""
+        if not code and os.environ.get("GITHUB_EVENT_PATH"):
+            # Read the code straight from the workflow_dispatch payload (never logged).
+            event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+            code = (event.get("inputs") or {}).get("code") or ""
+        if not code:
+            sys.exit("No login code given: run the workflow with action=login-finish and the code.")
+        asyncio.run(login_finish(code))
     elif mode == "fetch":
         asyncio.run(fetch())
     else:

@@ -91,6 +91,13 @@ jobs:
 
       - run: pip install telethon cryptography
 
+      # The login code must never appear in the (public) log: it is read from the
+      # event file inside the script, so it is not in any env dump or script text.
+      - name: Mask login code
+        run: |
+          code=$(jq -r '.inputs.code // empty' "$GITHUB_EVENT_PATH")
+          if [ -n "$code" ]; then echo "::add-mask::$code"; fi
+
       - name: Run
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
@@ -99,11 +106,9 @@ jobs:
           TG_2FA: ${{ secrets.TG_2FA }}
           SESSION_KEY: ${{ secrets.SESSION_KEY }}
           ACTION: ${{ github.event.inputs.action || 'fetch' }}
-          CODE: ${{ github.event.inputs.code }}
           DATA_DIR: data
         run: |
-          if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; fi
-          python schedule-widget/fetch_schedule.py "$ACTION" "$CODE"
+          python schedule-widget/fetch_schedule.py "$ACTION"
 
       - name: Save data
         if: always()
