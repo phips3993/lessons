@@ -217,9 +217,7 @@
      "group": "K9-25-1",
      "subject": "Математика",
      "teacher": "Євдокимов І.В.",
-     "room": "",
-     "instead": "Фізична культура",
-     "room_planned": "С/З"
+     "room": "---"
     }
    ],
    "empty": false
@@ -228,44 +226,58 @@
    "label": "Вівторок, Знаменник",
    "lessons": [
     {
-     "n": 1,
-     "start": "08:00",
-     "end": "09:20",
-     "replacement": false,
-     "group": "K9-25-1",
-     "subject": "Захист України",
-     "teacher": "",
-     "room": "За розкладом осередка"
-    },
-    {
      "n": 2,
      "start": "09:30",
      "end": "10:50",
-     "replacement": false,
+     "replacement": true,
      "group": "K9-25-1",
-     "subject": "Фізика і астрономія",
-     "teacher": "Удовиченко Є.О.",
-     "room": "312"
+     "subject": "Українська література",
+     "teacher": "Кравченко А.В.",
+     "room": "",
+     "instead": "Фізика і астрономія",
+     "room_planned": "312"
     },
     {
      "n": 3,
      "start": "11:10",
      "end": "12:30",
-     "replacement": false,
+     "replacement": true,
      "group": "K9-25-1",
-     "subject": "Адміністративне право України",
-     "teacher": "Кабанова О.Г.",
-     "room": "412"
+     "subject": "Конфліктологія",
+     "teacher": "Дирда В.О.",
+     "room": "",
+     "instead": "Адміністративне право України",
+     "room_planned": "412"
+    },
+    {
+     "n": 4,
+     "start": "12:40",
+     "end": "14:00",
+     "replacement": true,
+     "group": "K9-25-1",
+     "subject": "Фізика і астрономія",
+     "teacher": "Удовиченко Є.О.",
+     "room": ""
+    },
+    {
+     "n": 5,
+     "start": "14:10",
+     "end": "15:30",
+     "replacement": true,
+     "group": "K9-25-1",
+     "subject": "Українська література",
+     "teacher": "Коваленко В.І.",
+     "room": ""
     }
    ],
    "empty": false
   }
  },
  "status": {
-  "checked": "2026-12-14T18:07+00:00",
+  "checked": "2026-12-14T19:07+00:00",
   "ok": true,
   "error": null,
-  "last_ok": "2026-12-14T18:07+00:00"
+  "last_ok": "2026-12-14T19:07+00:00"
  },
- "updated": "2026-12-14T18:07+00:00"
+ "updated": "2026-12-14T19:07+00:00"
 }
