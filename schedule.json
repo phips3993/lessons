@@ -610,14 +610,26 @@
    "label": "Понеділок, Знаменник",
    "lessons": [
     {
+     "n": 1,
+     "start": "08:00",
+     "end": "09:20",
+     "replacement": true,
+     "group": "K9-25-1",
+     "subject": "Українська мова",
+     "teacher": "Коваленко В.І.",
+     "room": ""
+    },
+    {
      "n": 2,
      "start": "09:30",
      "end": "10:50",
-     "replacement": false,
+     "replacement": true,
      "group": "K9-25-1",
-     "subject": "Українська література",
-     "teacher": "Михайлець Я.В.",
-     "room": "414"
+     "subject": "Фізична культура",
+     "teacher": "Мотайов М.М.",
+     "room": "",
+     "instead": "Українська література",
+     "room_planned": "414"
     },
     {
      "n": 3,
@@ -633,21 +645,23 @@
      "n": 4,
      "start": "12:40",
      "end": "14:00",
-     "replacement": false,
+     "replacement": true,
      "group": "K9-25-1",
-     "subject": "Фізична культура",
-     "teacher": "Мотайов М.М.",
-     "room": "С/З"
+     "subject": "Українська література",
+     "teacher": "Коваленко В.І.",
+     "room": "",
+     "instead": "Фізична культура",
+     "room_planned": "С/З"
     }
    ],
    "empty": false
   }
  },
  "status": {
-  "checked": "2026-12-27T06:07+00:00",
+  "checked": "2026-12-27T07:07+00:00",
   "ok": true,
   "error": null,
-  "last_ok": "2026-12-27T06:07+00:00"
+  "last_ok": "2026-12-27T07:07+00:00"
  },
- "updated": "2026-12-27T06:07+00:00"
+ "updated": "2026-12-27T07:07+00:00"
 }
